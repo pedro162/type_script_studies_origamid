@@ -1,0 +1,26 @@
+# Dependências
+node_modules/
+
+# Saída do compilador TypeScript (outDir) e cache incremental
+dist/
+*.tsbuildinfo
+
+# Testes
+coverage/
+
+# Logs
+*.log
+
+# Variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Editores e sistema operacional
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Arquivos gerados por ferramentas
+.github/modernize/
