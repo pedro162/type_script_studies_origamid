@@ -1,0 +1,1 @@
+# type_script_studies_origamid
